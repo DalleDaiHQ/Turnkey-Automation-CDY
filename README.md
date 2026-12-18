@@ -35,7 +35,7 @@ Automate your interactions with Turnkey Wallet using this Python bot.
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/DalleDai/Turnkey-Automation-CDY.git
+   git clone https://github.com/DalleDaiHQ/Turnkey-Automation-CDY.git
     ```
    ```bash
    cd Turnkey-Automation-CDY
@@ -110,7 +110,7 @@ Make sure your installed library versions match `requirements.txt`.
 ---
 ## Happy Farming! 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
